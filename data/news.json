@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 07:27",
+ "updated_at": "2026-12-01 18:55",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,27 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "money.udn.com:5607/9912724",
+   "title": "玻纖布四檔漲停 富喬估明年高階品占比逾六成、台玻收復月季線",
+   "date": "2026-12-01",
+   "url": "https://money.udn.com/money/story/5607/9912724",
+   "summary": "富喬（1815）30日召開法說會，看好第二代Low DK2玻纖布將成為2027年核心成長動能，對明年營運維持審慎樂觀。玻纖布族群1日全面強漲，台玻（1802）、富喬、德宏（5475）、建榮（5340）四檔個股均攻上漲停板，南亞（1303）也上漲逾4%。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35570799.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600",
+   "paywall_hint": false,
+   "companies": [
+    "南亞",
+    "玻纖布廠"
+   ],
+   "topics": [
+    "玻纖布 / Low-Dk",
+    "營收 / 財報"
+   ],
+   "fetched_at": "2026-12-01 18:55"
+  },
   {
    "origin": "",
    "id": "ctee.com.tw:20261201700268",
