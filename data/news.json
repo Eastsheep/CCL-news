@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 18:55",
+ "updated_at": "2026-12-02 16:01",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,47 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "money.udn.com:5612/9914749",
+   "title": "Google TPU 明年成長拚翻倍！PCB、ABF 載板、CCL 全面升級 8檔台廠受惠",
+   "date": "2026-12-02",
+   "url": "https://money.udn.com/money/story/5612/9914749",
+   "summary": "Google TPU 平台明年規格持續提升且有望翻倍以上成長。業界看好，明年載板PCB與CCL大升級趨勢延續，相關PCB載板主力供應商包含欣興（3037）、景碩（3189）、南電（8046）、金像電（2368）、臻鼎（4958）以及CCL廠商台光電（2383）、Panasonic、斗山、台燿（6274）等皆可望持續受惠成長，聯茂（6213）也積極搶進AI 伺服器／高速交換器／CPO 與其他 CSP 自研晶片材料市場。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35573634.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=772&sl=W&fw=1050&exp=3600",
+   "paywall_hint": false,
+   "companies": [
+    "台光電",
+    "台燿",
+    "聯茂",
+    "斗山",
+    "松下"
+   ],
+   "topics": [
+    "AI 伺服器 / 交換器",
+    "CPO / 載板"
+   ],
+   "fetched_at": "2026-12-02 16:01"
+  },
+  {
+   "origin": "",
+   "id": "ctee.com.tw:20261202701409",
+   "title": "台積電再度站上2300元 富邦：AI投資大檢驗 明年指數上看5萬5千點",
+   "date": "2026-12-02",
+   "url": "https://www.ctee.com.tw/news/20261202701409-430503",
+   "summary": "美國科技股回神，台股開盤站上42K，樂觀情緒推升、台積電早盤最高上漲70元、來到2350元，指數上探4萬2626點，聯發科、台達電、鴻海等表現不俗，欣興、台光電、南亞科等同步走強，AI與半導體相關族群買氣回溫，帶動台股多頭氣勢。 富邦金控2日舉辦「富邦財經趨勢論壇」，富邦投顧董事長陳奕光表示，AI投資進入大檢驗，雖然美國民主黨大勝、資料中心建置速度成變數，但AI資本支出仍維持擴張，台股在基本面、",
+   "source": "工商時報",
+   "author": "",
+   "image": "",
+   "paywall_hint": false,
+   "fetched_at": "2026-12-02 16:01",
+   "companies": [
+    "台光電"
+   ],
+   "topics": []
+  },
   {
    "origin": "",
    "id": "money.udn.com:5607/9912724",
