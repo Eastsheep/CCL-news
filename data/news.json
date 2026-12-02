@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 16:01",
+ "updated_at": "2026-12-03 01:29",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,24 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "money.udn.com:5607/9916410",
+   "title": "就市論勢／PCB、銅箔基板 需求熱",
+   "date": "2026-12-03",
+   "url": "https://money.udn.com/money/story/5607/9916410",
+   "summary": "輝達執行長黃仁勳面對美國國會就晶片出口管制、國家安全及公司治理等議題質詢，短期難免提高科技股波動，但國安調查與政策審查不等同AI硬體需求消失。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://money.udn.com/static/img/moneyudn.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "銅箔 / HVLP",
+    "AI 伺服器 / 交換器"
+   ],
+   "fetched_at": "2026-12-03 01:29"
+  },
   {
    "origin": "",
    "id": "money.udn.com:5612/9914749",
