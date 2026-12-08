@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 15:42",
+ "updated_at": "2026-12-09 05:58",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -56,6 +56,26 @@
   },
   {
    "origin": "",
+   "id": "digitimes.com.tw:0000777458_Z6K5V1624VUROD9Q4Q1CO",
+   "title": "高頻高速銅箔技術外流中國曝警訊　前金居、台燿主管遭求刑9年",
+   "date": "2026-12-08",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777458_Z6K5V1624VUROD9Q4Q1CO",
+   "summary": "台灣PCB供應鏈高頻高速銅箔技術洩密案傳出後續，先前任職於金居、台燿之高階技術研發主管宋雲興，因惡意重製、 洩漏核心營業秘密，提供給中國競爭同業德福使用，涉嫌違反《營業秘密法》等，遭雲林地檢署向法院求處9年有期徒刑。",
+   "source": "DIGITIMES",
+   "author": "",
+   "image": "https://img.digitimes.com/newsimg/2026/1208/777458-1-4q1co1942_l.jpg",
+   "paywall_hint": false,
+   "companies": [
+    "台燿",
+    "銅箔廠"
+   ],
+   "topics": [
+    "銅箔 / HVLP"
+   ],
+   "fetched_at": "2026-12-09 05:58"
+  },
+  {
+   "origin": "",
    "id": "digitimes.com.tw:0000777394_13L2JXT7LG93ZM3FWW03J",
    "title": "聯茂10月獲利逼近3Q26半數　看好高速成長延續至2029",
    "date": "2026-12-08",
@@ -73,6 +93,24 @@
     "營收 / 財報"
    ],
    "fetched_at": "2026-12-08 15:42"
+  },
+  {
+   "origin": "",
+   "id": "ctee.com.tw:20261208701901",
+   "title": "12／8台股雷達｜大盤多空激戰 穩懋、聯亞逆風飆漲停原因一次看",
+   "date": "2026-12-08",
+   "url": "https://www.ctee.com.tw/news/20261208701901-430204",
+   "summary": "今（8）日穩懋、聯亞等個股因題材助攻直奔漲停，反觀台燿、南亞等個股則出現震盪拉回修正。《工商財經網》精選今日盤面上最熱門具話題性的10檔熱門股，幫助讀者掌握最新市場動態及資金流向。",
+   "source": "工商時報",
+   "author": "",
+   "image": "",
+   "paywall_hint": false,
+   "fetched_at": "2026-12-09 05:58",
+   "companies": [
+    "台燿",
+    "南亞"
+   ],
+   "topics": []
   },
   {
    "origin": "",
