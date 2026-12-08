@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 07:52",
+ "updated_at": "2026-12-08 15:42",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,66 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "money.udn.com:5612/9926820",
+   "title": "高階 CCL 材料報價看漲 台燿泰國廠與低軌衛星布局受關注",
+   "date": "2026-12-08",
+   "url": "https://money.udn.com/money/story/5612/9926820",
+   "summary": "銅箔基板CCL高階材料報價看漲台燿（6274）可望持續受惠，此外，法人關注台燿泰國廠優勢，以及布局2027年的LEO低軌衛星產品進度。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/08/35591562.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=600&sl=W&fw=1050&exp=3600",
+   "paywall_hint": false,
+   "companies": [
+    "台燿"
+   ],
+   "topics": [
+    "M7/M8/M9 等級",
+    "銅箔 / HVLP",
+    "漲價 / 報價"
+   ],
+   "fetched_at": "2026-12-08 15:42"
+  },
+  {
+   "origin": "",
+   "id": "digitimes.com.tw:0000777394_13L2JXT7LG93ZM3FWW03J",
+   "title": "聯茂10月獲利逼近3Q26半數　看好高速成長延續至2029",
+   "date": "2026-12-08",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777394_13L2JXT7LG93ZM3FWW03J",
+   "summary": "銅箔基板（CCL）廠聯茂應主管機關要求，公告2026年10月自結獲利年增逾13倍，且單月每股盈餘達新台幣4.2元（單位下同），與第3季每股盈餘8.41元相比，僅單月表現即逼近前一季近半水準，展現強勁獲利動能。",
+   "source": "DIGITIMES",
+   "author": "",
+   "image": "https://img.digitimes.com/newsimg/2026/1208/777394-1-ww03j_l.jpg",
+   "paywall_hint": false,
+   "companies": [
+    "聯茂"
+   ],
+   "topics": [
+    "銅箔 / HVLP",
+    "營收 / 財報"
+   ],
+   "fetched_at": "2026-12-08 15:42"
+  },
+  {
+   "origin": "",
+   "id": "ctee.com.tw:20261208701321",
+   "title": "勝一、國精化11月營收雙位數成長 明年擴產布局電子材料",
+   "date": "2026-12-08",
+   "url": "https://www.ctee.com.tw/news/20261208701321-430503",
+   "summary": "半導體先進製程持續推進，帶動電子級化學材料需求成長，特化材料廠營運同步升溫。勝一（1773）11月營收年增30.81％，前11月累計134.08億元，已超越去年全年歷史紀錄；國精化（4722）11月營收年增21.79％，前11月累計38.16億元，年增10.83％。兩家公司明年將分別透過電子級溶劑擴產及高階銅箔基板（CCL）材料布局，挹注營運成長動能。 勝一11月合併營收13.72億元，月增",
+   "source": "工商時報",
+   "author": "",
+   "image": "",
+   "paywall_hint": false,
+   "fetched_at": "2026-12-08 15:42",
+   "companies": [],
+   "topics": [
+    "銅箔 / HVLP",
+    "擴產 / 產能",
+    "營收 / 財報"
+   ]
+  },
   {
    "origin": "",
    "id": "ctee.com.tw:20261206700118",
