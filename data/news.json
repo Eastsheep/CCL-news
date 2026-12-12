@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 19:35",
+ "updated_at": "2026-12-12 11:24",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,23 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "ctee.com.tw:20261212700014",
+   "title": "AWS自研晶片大升級！從世芯-KY到台光電、金像電  誰是台鏈最大贏家？",
+   "date": "2026-12-12",
+   "url": "https://www.ctee.com.tw/news/20261212700014-430201",
+   "summary": "美西時間11月30日登場的AWS re:Invent 2026正式定調企業雲端邁入Agentic AI時代，AI不再只是被動回答問題，而是自主拆解任務並執行行動。 由執行長Matt Garman與資深副總裁Peter DeSantis領軍發布的重點，可歸納為自研晶片雙線衝刺、開放模型突圍、AI代理治理與安全、基礎設施規模四大主軸，標誌著AWS正從雲端服務商，進一步轉型為掌握自研CPU、AI",
+   "source": "工商時報",
+   "author": "",
+   "image": "",
+   "paywall_hint": false,
+   "fetched_at": "2026-12-12 11:24",
+   "companies": [
+    "台光電"
+   ],
+   "topics": []
+  },
   {
    "origin": "",
    "id": "money.udn.com:5612/9933853",
