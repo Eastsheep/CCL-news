@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 15:42",
+ "updated_at": "2026-12-16 00:02",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,23 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "digitimes.com.tw:0000778270_ETR3Q7OU603Z8416Q3FU4",
+   "title": "亞泰金屬貼近泰國CCL客戶　斥資2億元購置當地土地及廠房",
+   "date": "2026-12-15",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778270_ETR3Q7OU603Z8416Q3FU4",
+   "summary": "考量到未來營運發展及訂單規劃需求，銅箔基板（CCL）上游含浸設備製造商亞泰金屬正式拍板，斥資不超過新台幣（以下同）2億元，取得泰國春武里工業區土地及廠房，就近服務當地PCB供應鏈客戶。",
+   "source": "DIGITIMES",
+   "author": "",
+   "image": "https://img.digitimes.com/newsimg/2026/1215/778270-1-q3fu4_l.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "銅箔 / HVLP"
+   ],
+   "fetched_at": "2026-12-16 00:02"
+  },
   {
    "origin": "",
    "id": "money.udn.com:5739/9939856",
