@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 18:00",
+ "updated_at": "2026-12-15 15:42",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,44 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "money.udn.com:5739/9939856",
+   "title": "台光電、世芯 認購亮",
+   "date": "2026-12-14",
+   "url": "https://money.udn.com/money/story/5739/9939856",
+   "summary": "台股昨（14）日隨美科技股同步反彈，台光電（2383）、世芯-KY等兩檔績優電子股表現相對強勢，預料後市仍有輪動機會，發行券商指出，偏多投資人不妨透過權證的槓桿效果，擴大短線獲利空間。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/14/35612357.jpg&M=1&s=Y&x=0&y=0&sw=1129&sh=554&sl=W&fw=1050&exp=3600",
+   "paywall_hint": false,
+   "companies": [
+    "台光電"
+   ],
+   "topics": [
+    "營收 / 財報"
+   ],
+   "fetched_at": "2026-12-15 15:42"
+  },
+  {
+   "origin": "",
+   "id": "money.udn.com:5607/9938951",
+   "title": "上市櫃公司11月營收續創佳績 法人建議優先關注這幾檔",
+   "date": "2026-12-14",
+   "url": "https://money.udn.com/money/story/5607/9938951",
+   "summary": "上市櫃公司受惠人工智慧（AI）需求強勁，11月整體營收續創佳績，多達179家創單月歷史新高紀錄，法人建議，優先關注健鼎（3044）、智邦（2345）、台光電（2383）及視陽（6782）等第4季營收達成率優於預期，且2027年成長動能可望進一步強化個股。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/04/24/34885641.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600",
+   "paywall_hint": false,
+   "companies": [
+    "台光電"
+   ],
+   "topics": [
+    "營收 / 財報"
+   ],
+   "fetched_at": "2026-12-15 15:42"
+  },
   {
    "origin": "",
    "id": "ctee.com.tw:20261213700572",
