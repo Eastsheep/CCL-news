@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 00:02",
+ "updated_at": "2026-12-16 12:46",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,47 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "digitimes.com.tw:0000778191_FLK260VW8YGGI62ZJIN75",
+   "title": "斗山傳押注玻璃基板　接班「雙星」迎來經營大考",
+   "date": "2026-12-16",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778191_FLK260VW8YGGI62ZJIN75",
+   "summary": "南韓斗山集團（Doosan Group）正加速擴大半導體材料事業版圖。繼斥資約2.3兆韓元（約17億美元）收購SK Siltron控制權後，斗山又傳出評估投資精密玻璃加工企業，探索切入下一代半導體玻璃基板市場。",
+   "source": "DIGITIMES",
+   "author": "",
+   "image": "https://img.digitimes.com/newsimg/2026/1216/778191-1-jin75_l.jpg",
+   "paywall_hint": false,
+   "companies": [
+    "斗山"
+   ],
+   "topics": [],
+   "fetched_at": "2026-12-16 12:46"
+  },
+  {
+   "origin": "",
+   "id": "ctee.com.tw:20261216700190",
+   "title": "台燿11月EPS達4.51元",
+   "date": "2026-12-16",
+   "url": "https://www.ctee.com.tw/news/20261216700190-430502",
+   "summary": "銅箔基板（CCL）廠台燿15日公告11月自結獲利，單月稅後純益13.55億元，年增243.9％，每股稅後純益（EPS）4.51元，年增231.6％。 法人看好，隨泰國廠第四季再開出10萬張CCL產能，加上M7、M8等級高階材料報價看漲，第四季營運可望續創新高。 台燿11月合併營收64.11億元，月減1.05％、年增111.94％，法人推估，主要受到特殊應用積體電路（ASIC）平台進入產",
+   "source": "工商時報",
+   "author": "",
+   "image": "",
+   "paywall_hint": false,
+   "fetched_at": "2026-12-16 12:46",
+   "companies": [
+    "台燿"
+   ],
+   "topics": [
+    "M7/M8/M9 等級",
+    "銅箔 / HVLP",
+    "漲價 / 報價",
+    "擴產 / 產能",
+    "AI 伺服器 / 交換器",
+    "營收 / 財報"
+   ]
+  },
   {
    "origin": "",
    "id": "digitimes.com.tw:0000778270_ETR3Q7OU603Z8416Q3FU4",
