@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 09:30",
+ "updated_at": "2026-12-19 00:17",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,25 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "wealth.com.tw:b6a7664c-f489-485d-a6e6-5175561ebf03",
+   "title": "張捷：銅箔基板邁入黃金成長期",
+   "date": "2026-12-18",
+   "url": "https://www.wealth.com.tw/articles/b6a7664c-f489-485d-a6e6-5175561ebf03",
+   "summary": "隨著輝達新世代平台（Vera Rubin及後續）放量，及各大CSP自研晶片推進，板材訊號傳輸損耗要求愈趨嚴苛。市場主流正加速由M7/M8升級至M8+搭配HVLP4高階銅箔，甚至推進至M9與M10世代。",
+   "source": "財訊",
+   "author": "",
+   "image": "https://static.wealth.com.tw/11f57ca3e9bb8f5ade8f75559f6ace06d6328256.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "M7/M8/M9 等級",
+    "銅箔 / HVLP",
+    "AI 伺服器 / 交換器"
+   ],
+   "fetched_at": "2026-12-19 00:17"
+  },
   {
    "origin": "",
    "id": "money.udn.com:5607/9944522",
