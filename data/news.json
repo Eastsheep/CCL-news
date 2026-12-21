@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 09:16",
+ "updated_at": "2026-12-22 03:51",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,139 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "money.udn.com:5710/9953910",
+   "title": "上緯啟動轉型 布局CCL材料",
+   "date": "2026-12-22",
+   "url": "https://money.udn.com/money/story/5710/9953910",
+   "summary": "上緯控股（3708）搶攻AI高階電子材料商機，董事長蔡朝陽昨（21）日宣布，銅箔基板（CCL）樹脂材料首條產線預計明年下半年小批量產、2028年放量，另將加速布局無人機、AI機器人，並力拚明年完成一項併購案，全面啟動轉型成長計畫。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://money.udn.com/static/img/moneyudn.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "銅箔 / HVLP",
+    "樹脂 / 添加劑"
+   ],
+   "fetched_at": "2026-12-22 03:51"
+  },
+  {
+   "origin": "",
+   "id": "digitimes.com.tw:0000778898_DSC7LU1PLIC1HZ7T7NSI1",
+   "title": "半導體測試介面缺料升溫　點名PCB、CCL、探針「三大關卡」",
+   "date": "2026-12-22",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778898_DSC7LU1PLIC1HZ7T7NSI1",
+   "summary": "隨著小晶片（Chiplet）架構日益普及，AI加速器、伺服器CPU等應用對先進半導體測試需求明顯攀升，帶動高階測試介面產能同步吃緊，涵蓋探針卡（Probe Card）、測試載板、測試座（Socket）等。",
+   "source": "DIGITIMES",
+   "author": "",
+   "image": "https://img.digitimes.com/newsimg/2026/1222/778898-1-7nsi1_l.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "擴產 / 產能",
+    "CPO / 載板"
+   ],
+   "fetched_at": "2026-12-22 03:51"
+  },
+  {
+   "origin": "",
+   "id": "money.udn.com:5612/9954140",
+   "title": "上緯法說／印刷電路板銅箔基板樹脂材料明年小批量產 切入高階電子鏈",
+   "date": "2026-12-21",
+   "url": "https://money.udn.com/money/story/5612/9954140",
+   "summary": "上緯控股（3708）21日召開法說，董事長蔡朝陽宣布，上緯瞄準AI伺服器、高速網通等對高頻高速傳輸需求，積極布局印刷電路板銅箔基板（CCL）樹脂材料，第一期首條產線預計2027年下半年小批量產，將正式切入高階電子產業鏈。",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35633041.jpg&M=1&s=Y&x=0&y=0&sw=1271&sh=872&sl=W&fw=1050&exp=3600",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "銅箔 / HVLP",
+    "樹脂 / 添加劑",
+    "AI 伺服器 / 交換器",
+    "營收 / 財報"
+   ],
+   "fetched_at": "2026-12-22 03:51"
+  },
+  {
+   "origin": "",
+   "id": "money.udn.com:5612/9953806",
+   "title": "上緯：CCL上游關鍵材料明年量產　續布局新領域",
+   "date": "2026-12-21",
+   "url": "https://money.udn.com/money/story/5612/9953806",
+   "summary": "上緯控股今天召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃...",
+   "source": "經濟日報",
+   "author": "經濟日報",
+   "image": "https://money.udn.com/static/img/moneyudn.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "銅箔 / HVLP",
+    "樹脂 / 添加劑",
+    "營收 / 財報"
+   ],
+   "fetched_at": "2026-12-22 03:51"
+  },
+  {
+   "origin": "",
+   "id": "digitimes.com.tw:0000778932_FBP8PXH94082ED123WAFY",
+   "title": "上緯CCL材料拚2027年量產　搶AI伺服器高速傳輸商機",
+   "date": "2026-12-21",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778932_FBP8PXH94082ED123WAFY",
+   "summary": "上緯控股表示，2027年加碼研發和資本支出，銅箔基板（CCL）材料首條產線第1期預計2027年量產，並規劃於2027年第3季推出「台灣土狗」非紅四足機器人的樣機。",
+   "source": "DIGITIMES",
+   "author": "",
+   "image": "https://img.digitimes.com/newsimg/2026/1221/778932-1-3wafy_l.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "銅箔 / HVLP",
+    "AI 伺服器 / 交換器"
+   ],
+   "fetched_at": "2026-12-22 03:51"
+  },
+  {
+   "origin": "",
+   "id": "ctee.com.tw:20261221701756",
+   "title": "花旗環球升評 台塑四寶集團做帳行情旺",
+   "date": "2026-12-21",
+   "url": "https://www.ctee.com.tw/news/20261221701756-430201",
+   "summary": "花旗環球證券指出，台塑四寶現金殖利率具吸引力，集團中的南亞（1303）又享有電子材料業務上揚，銅箔基板（CCL）產品組合朝AI、ASIC應用升級優勢；再加上市場對年底集團做帳寄予一定期待感。三個利多匯聚，花旗環球終結對台塑（1301）與南亞悲觀看法，啟動升評，並重申看多台塑化（6505）為四寶中投資最優選，給予「買進」投資評等。 根據花旗環球估算，台塑化現金殖利率約9.4％、南亞約6.1％、",
+   "source": "工商時報",
+   "author": "",
+   "image": "",
+   "paywall_hint": false,
+   "fetched_at": "2026-12-22 03:51",
+   "companies": [
+    "南亞"
+   ],
+   "topics": [
+    "銅箔 / HVLP",
+    "AI 伺服器 / 交換器"
+   ]
+  },
+  {
+   "origin": "",
+   "id": "cna.com.tw:afe/202612210251",
+   "title": "上緯：CCL上游關鍵材料明年量產　續布局新領域",
+   "date": "2026-12-21",
+   "url": "https://www.cna.com.tw/news/afe/202612210251.aspx",
+   "summary": "上緯控股今天召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產，期望由材料供應角色進一步切入高階電子產業鏈。",
+   "source": "中央社",
+   "author": "中央通訊社",
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261221/1200x900_wmky_543927418085_202605120184000000.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "玻纖布 / Low-Dk",
+    "銅箔 / HVLP",
+    "樹脂 / 添加劑",
+    "營收 / 財報"
+   ],
+   "fetched_at": "2026-12-22 03:51"
+  },
   {
    "origin": "",
    "id": "ctee.com.tw:20261220700255",
