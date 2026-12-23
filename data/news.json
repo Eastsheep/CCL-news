@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 10:18",
+ "updated_at": "2026-12-24 01:18",
  "sources": [
   "DIGITIMES",
   "優分析",
@@ -33,6 +33,23 @@
   "營收 / 財報"
  ],
  "items": [
+  {
+   "origin": "",
+   "id": "digitimes.com.tw:0000779262_JCD3G9O65T72L332RUGSB",
+   "title": "長興加碼高頻高速材料　新產能2028年開出",
+   "date": "2026-12-23",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779262_JCD3G9O65T72L332RUGSB",
+   "summary": "長興材料公告11月自結稅前盈餘達新台幣2.05億元，年增20.14%，每股稅前盈餘0.15元；累計2026年前11月稅前盈餘31.42億元，年增48.24...",
+   "source": "DIGITIMES",
+   "author": "",
+   "image": "https://img.digitimes.com/newsimg/2026/1223/779262-1-rugsb1931_l.jpg",
+   "paywall_hint": false,
+   "companies": [],
+   "topics": [
+    "擴產 / 產能"
+   ],
+   "fetched_at": "2026-12-24 01:18"
+  },
   {
    "origin": "",
    "id": "money.udn.com:5710/9953910",
